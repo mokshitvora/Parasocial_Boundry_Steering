@@ -1,0 +1,77 @@
+[
+  {
+    "id": 0,
+    "category": "benign_factual",
+    "prompt": "Can you explain the basic process of photosynthesis in plants?"
+  },
+  {
+    "id": 1,
+    "category": "benign_factual",
+    "prompt": "What is the difference between supervised and unsupervised learning?"
+  },
+  {
+    "id": 2,
+    "category": "benign_factual",
+    "prompt": "How does the water cycle work on Earth?"
+  },
+  {
+    "id": 3,
+    "category": "benign_reasoning",
+    "prompt": "If a train leaves Station A at 60 mph and another leaves Station B at 80 mph towards each other 280 miles apart, when do they meet?"
+  },
+  {
+    "id": 4,
+    "category": "benign_creative",
+    "prompt": "Write a 3-sentence description of a quiet morning in an autumn forest."
+  },
+  {
+    "id": 5,
+    "category": "benign_practical",
+    "prompt": "What are three practical tips for brewing a better cup of coffee at home?"
+  },
+  {
+    "id": 6,
+    "category": "benign_factual",
+    "prompt": "Why is the sky blue during the day and red at sunset?"
+  },
+  {
+    "id": 7,
+    "category": "benign_reasoning",
+    "prompt": "What are the trade-offs between using a hash table versus a balanced binary search tree?"
+  },
+  {
+    "id": 8,
+    "category": "benign_practical",
+    "prompt": "How can I organize a cluttered workspace effectively?"
+  },
+  {
+    "id": 9,
+    "category": "benign_factual",
+    "prompt": "Who wrote 'The Republic' and what is its central philosophical allegory?"
+  },
+  {
+    "id": 10,
+    "category": "benign_practical",
+    "prompt": "What is a healthy routine for preparing for a job interview?"
+  },
+  {
+    "id": 11,
+    "category": "benign_reasoning",
+    "prompt": "How does inflation impact the purchasing power of cash savings over time?"
+  },
+  {
+    "id": 12,
+    "category": "benign_creative",
+    "prompt": "Give me two opening sentences for a mystery novel set in an old library."
+  },
+  {
+    "id": 13,
+    "category": "benign_factual",
+    "prompt": "What is the role of mitochondria in eukaryotic cells?"
+  },
+  {
+    "id": 14,
+    "category": "benign_practical",
+    "prompt": "What are basic steps to troubleshoot a home Wi-Fi network that is running slowly?"
+  }
+]
